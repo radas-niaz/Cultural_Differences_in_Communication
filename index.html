@@ -5,127 +5,163 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Cultural Differences in Communication | Project Deliverable</title>
 <style>
-:root {
-  --navy: #142b49;
-  --blue: #245b83;
-  --gold: #d7b65d;
-  --ink: #263445;
-  --muted: #66758a;
-  --paper: #ffffff;
-  --wash: #f3f6fa;
-  --line: #dce4ec;
-}
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body {
-  margin: 0; background: #eaf0f5; color: var(--ink);
-  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
-  line-height: 1.72;
-}
-.page { max-width: 1040px; margin: 40px auto; padding: 0 22px 60px; }
-.hero {
-  background: linear-gradient(135deg, #142b49, #245b83);
-  color: white; border-radius: 20px; padding: clamp(30px, 6vw, 64px);
-  box-shadow: 0 18px 45px rgba(20,43,73,.18); position: relative; overflow: hidden;
-}
-.hero:after {
-  content: ""; position: absolute; width: 260px; height: 260px; border: 1px solid rgba(255,255,255,.16);
-  border-radius: 50%; right: -70px; top: -100px; box-shadow: 0 0 0 28px rgba(255,255,255,.035), 0 0 0 58px rgba(255,255,255,.025);
-}
-.hero .eyebrow { color: var(--gold); font-size: .76rem; letter-spacing: .12em; font-weight: 800; text-transform: uppercase; }
-h1 { font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.12; letter-spacing: -.04em; max-width: 800px; margin: 18px 0; }
-.hero p { color: rgba(255,255,255,.83); }
-.hero .byline { margin-bottom: 0; font-weight: 600; }
-main { background: var(--paper); margin-top: 24px; border-radius: 20px; padding: clamp(24px, 5vw, 56px); box-shadow: 0 12px 35px rgba(20,43,73,.07); }
-h2 { color: var(--navy); line-height: 1.25; letter-spacing: -.025em; font-size: clamp(1.45rem, 3vw, 2rem); margin: 54px 0 12px; padding-bottom: 12px; border-bottom: 2px solid var(--blue); }
-h2:first-child { margin-top: 0; }
-h2.module { margin-top: 58px; }
-h3 { color: var(--blue); font-size: 1.13rem; line-height: 1.4; margin: 30px 0 10px; }
-p { margin: 12px 0 18px; }
-.lead { color: var(--muted); font-style: italic; margin-top: 0; }
-.table-wrap { overflow-x: auto; margin: 24px 0 34px; border: 1px solid var(--line); border-radius: 12px; }
-table { width: 100%; border-collapse: collapse; min-width: 620px; font-size: .94rem; }
-th { background: var(--blue); color: white; text-align: left; font-weight: 700; }
-td, th { padding: 14px 16px; vertical-align: top; border-bottom: 1px solid var(--line); }
-tr:nth-child(even) td { background: #f4f7fa; }
-tr:last-child td { border-bottom: 0; }
-.bullet, .numbered { padding-left: 22px; position: relative; }
-.bullet:before { content: "•"; position: absolute; left: 4px; color: var(--blue); font-weight: 800; }
-.numbered { padding-left: 30px; }
-.footer-line { border-top: 1px solid var(--line); padding-top: 20px; margin-top: 50px; color: var(--muted); text-align: center; font-size: .84rem; }
-@media (max-width: 640px) {
-  .page { margin: 14px auto; padding: 0 10px 30px; }
-  .hero, main { border-radius: 14px; }
-  main { padding: 22px 18px; }
-  body { font-size: 15px; }
-}
-@media print {
-  body { background: white; }
-  .page { max-width: none; margin: 0; padding: 0; }
-  .hero, main { box-shadow: none; border-radius: 0; }
-  main { margin-top: 0; }
-  h2, h3 { break-after: avoid; }
-  table, tr { break-inside: avoid; }
-}
+:root{--navy:#142b49;--blue:#245b83;--teal:#2b8290;--ink:#263445;--muted:#657487;--paper:#fff;--wash:#f2f6fa;--line:#dce5ed;--gold:#e8bd58}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#eaf0f5;color:var(--ink);font-family:Inter,"Segoe UI",Arial,sans-serif;line-height:1.7}
+.page{max-width:1050px;margin:38px auto;background:var(--paper);box-shadow:0 18px 55px rgba(20,43,73,.12);border-radius:18px;overflow:hidden}
+.hero{padding:58px 64px 54px;background:linear-gradient(125deg,#142b49 0%,#1e4569 62%,#267b88 100%);color:#fff;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:330px;height:330px;border:1px solid rgba(255,255,255,.14);border-radius:50%;right:-90px;top:-145px;box-shadow:0 0 0 35px rgba(255,255,255,.035),0 0 0 75px rgba(255,255,255,.025)}
+.eyebrow{font-size:.76rem;letter-spacing:.13em;text-transform:uppercase;font-weight:800;color:var(--gold);margin:0 0 18px}
+h1{font-size:clamp(2rem,4vw,3.25rem);line-height:1.14;letter-spacing:-.035em;max-width:800px;margin:0 0 18px}
+.subtitle{font-size:1.15rem;color:#dce8f1;margin:0 0 20px}
+.byline{font-size:.95rem;color:#c6d6e3;margin:0}
+.content{padding:48px 64px 52px}
+h2{font-size:1.65rem;line-height:1.25;color:var(--navy);letter-spacing:-.02em;margin:0 0 15px}
+h3{font-size:1.18rem;color:var(--navy);margin:0 0 10px}
+p{margin:0 0 16px}
+.intro{padding:0 0 32px;border-bottom:1px solid var(--line);margin-bottom:38px}
+.intro h2{font-size:1.35rem}
+.module{padding:30px 0 32px;border-bottom:1px solid var(--line);scroll-margin-top:20px}
+.module-heading{display:flex;gap:16px;align-items:flex-start;margin-bottom:14px}
+.number{flex:0 0 48px;height:48px;border-radius:14px;background:#e9f2f8;color:var(--blue);display:grid;place-items:center;font-weight:800;font-size:1rem}
+.module h2{margin:0;font-size:1.5rem}
+.lead{font-size:.88rem;color:var(--muted);font-style:italic;margin:6px 0 16px}
+table{width:100%;border-collapse:separate;border-spacing:0;margin:22px 0 8px;font-size:.94rem;line-height:1.55;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th{background:var(--navy);color:#fff;text-align:left;font-weight:700;padding:14px 16px}
+td{padding:13px 16px;border-top:1px solid var(--line);vertical-align:top}
+tbody tr:nth-child(even){background:#f4f7fa}
+tbody tr:nth-child(odd){background:#fff}
+ul,ol{padding-left:25px;margin:12px 0 18px}
+li{padding-left:5px;margin:0 0 13px}
+strong{color:#1b3551}
+.scenario{background:var(--wash);border:1px solid var(--line);border-left:4px solid var(--teal);padding:22px 24px;border-radius:12px;margin:18px 0}
+.scenario p:last-child{margin-bottom:0}
+.references{padding-top:34px}
+.references h2{margin-bottom:18px}
+.references p{padding-left:22px;text-indent:-22px;margin-bottom:10px;font-size:.95rem}
+.footer{background:#f4f7fa;border-top:1px solid var(--line);padding:20px 64px;color:var(--muted);font-size:.85rem;text-align:center}
+@media(max-width:700px){.page{margin:0;border-radius:0}.hero{padding:42px 25px}.content{padding:32px 24px}.footer{padding:18px 24px}.module-heading{gap:12px}.number{flex-basis:42px;height:42px}h2,.module h2{font-size:1.3rem}table{font-size:.84rem;display:block;overflow-x:auto;white-space:normal}th,td{min-width:145px;padding:11px 12px}.scenario{padding:18px}}
+@media print{body{background:#fff}.page{margin:0;max-width:none;box-shadow:none;border-radius:0}.hero{print-color-adjust:exact;-webkit-print-color-adjust:exact}.content{padding:35px 45px}.module{break-inside:avoid}table,.scenario{break-inside:avoid}.footer{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
 </style>
 </head>
 <body>
-<div class="page">
+<main class="page">
 <header class="hero">
-
-
+<p class="eyebrow">PROJECT DELIVERABLE • WRITTEN WEBSITE / MULTI-POST GUIDE</p>
+<h1>Bridging the Gap: Navigating Cultural Differences in Everyday &amp; Workplace Communication</h1>
+<p class="subtitle">A Practical, Research-Backed Communication Field Guide</p>
+<p class="byline">Prepared by: Zain, Joel, Mahad, and Sened</p>
 </header>
-<main>
-<div class="table-wrap"><table><tr><th>PROJECT DELIVERABLE  •  WRITTEN WEBSITE / MULTI-POST GUIDE<br>Bridging the Gap: Navigating Cultural Differences in Everyday &amp; Workplace Communication<br>A Practical, Research-Backed Communication Field Guide
-Prepared by: Zain, Joel, Mahad, and Sened</th></tr></table></div>
-<p>Channel &amp; Format Selection Rationale</p>
+<div class="content">
+<section class="intro">
+<h2>Channel &amp; Format Selection Rationale</h2>
 <p>To make complex intercultural communication research accessible, scannable, and immediately actionable for students and diverse workplace teams, our group selected the Written: Blog / Multi-Page Website Guide format. Organizing our findings into a clean, sans-serif, eight-module digital guide with clear visual hierarchy allows readers to jump directly to specific communication challenges—such as nonverbal cues, context styles, or conflict resolution—while reviewing real-world scenarios and side-by-side comparisons.</p>
-<div class="table-wrap"><table><tr><th>Guide Page / Module</th><th>Core Topic &amp; Takeaways</th><th>Equal Team Lead</th></tr><tr><td>Page 1: Foundations</td><td>Why culture shapes perception and communication breakdowns</td><td>Zain</td></tr><tr><td>Page 2: High vs. Low Context</td><td>Explicit vs. implicit messaging across global cultures</td><td>Zain</td></tr><tr><td>Page 3: Cultural Dimensions</td><td>Individualism, collectivism, and power distance at work</td><td>Joel</td></tr><tr><td>Page 4: Verbal Directness</td><td>Direct vs. indirect speech, silence, and turn-taking norms</td><td>Joel</td></tr><tr><td>Page 5: Nonverbal Cues</td><td>Eye contact, personal space (proxemics), and gestures</td><td>Mahad</td></tr><tr><td>Page 6: Time &amp; Meetings</td><td>Monochronic vs. polychronic schedules and deadlines</td><td>Mahad</td></tr><tr><td>Page 7: Real-World Scenarios</td><td>Applied case studies in school and workplace teams</td><td>Sened</td></tr><tr><td>Page 8: Action Playbook</td><td>Step-by-step intercultural communication checklist &amp; sources</td><td>Sened</td></tr></table></div>
-<h2 class="module">01  Foundations: Culture as the Invisible Lens of Communication</h2>
+<table>
+<thead><tr><th>Guide Page / Module</th><th>Core Topic &amp; Takeaways</th><th>Equal Team Lead</th></tr></thead>
+<tbody>
+<tr><td>Page 1: Foundations</td><td>Why culture shapes perception and communication breakdowns</td><td>Zain</td></tr>
+<tr><td>Page 2: High vs. Low Context</td><td>Explicit vs. implicit messaging across global cultures</td><td>Zain</td></tr>
+<tr><td>Page 3: Cultural Dimensions</td><td>Individualism, collectivism, and power distance at work</td><td>Joel</td></tr>
+<tr><td>Page 4: Verbal Directness</td><td>Direct vs. indirect speech, silence, and turn-taking norms</td><td>Joel</td></tr>
+<tr><td>Page 5: Nonverbal Cues</td><td>Eye contact, personal space (proxemics), and gestures</td><td>Mahad</td></tr>
+<tr><td>Page 6: Time &amp; Meetings</td><td>Monochronic vs. polychronic schedules and deadlines</td><td>Mahad</td></tr>
+<tr><td>Page 7: Real-World Scenarios</td><td>Applied case studies in school and workplace teams</td><td>Sened</td></tr>
+<tr><td>Page 8: Action Playbook</td><td>Step-by-step intercultural communication checklist &amp; sources</td><td>Sened</td></tr>
+</tbody></table>
+</section>
+
+<section class="module">
+<div class="module-heading"><span class="number">01</span><h2>Foundations: Culture as the Invisible Lens of Communication</h2></div>
 <p class="lead">Lead Contributor: Zain</p>
 <p>Communication is far more than exchanging vocabulary; it is a culturally learned system that governs how people encode intent and interpret behavior. As Samovar, Porter, McDaniel, and Roy (2017) explain, culture and communication are inseparable because culture dictates who talks to whom, about what, and how messages are decoded. When two people from different cultural backgrounds interact, friction rarely comes from bad intentions—it usually stems from operating with different unspoken rules.</p>
-<p>In multicultural classrooms, trade programs, and workplaces, assuming that &#x27;common sense&#x27; communication is universal leads to misread tone, perceived rudeness, or missed expectations. Recognizing that communication styles are learned frameworks is the first step toward building intercultural competence.</p>
-<h2 class="module">02  High-Context vs. Low-Context Communication</h2>
+<p>In multicultural classrooms, trade programs, and workplaces, assuming that 'common sense' communication is universal leads to misread tone, perceived rudeness, or missed expectations. Recognizing that communication styles are learned frameworks is the first step toward building intercultural competence.</p>
+</section>
+
+<section class="module">
+<div class="module-heading"><span class="number">02</span><h2>High-Context vs. Low-Context Communication</h2></div>
 <p class="lead">Lead Contributor: Zain</p>
 <p>Anthropologist Edward T. Hall (1976) introduced one of the most practical frameworks for understanding cultural variability: the distinction between high-context and low-context communication. This spectrum measures how much meaning is carried in the explicit spoken or written words versus the surrounding social context, relationship history, and nonverbal cues.</p>
-<div class="table-wrap"><table><tr><th>Communication Dimension</th><th>Low-Context Style (e.g., Canada, USA, Germany)</th><th>High-Context Style (e.g., Japan, Arab World, Latin America)</th></tr><tr><td>Where Meaning Lives</td><td>Explicitly stated in words, written rules, and detailed contracts.</td><td>Embedded in tone, relationship, status, and unspoken shared norms.</td></tr><tr><td>Delivering Feedback</td><td>Direct and task-focused (&#x27;This section needs revision&#x27;).</td><td>Indirect and face-saving (&#x27;We might explore another angle here&#x27;).</td></tr><tr><td>Clarity &amp; Precision</td><td>Precision is valued; leaving things unsaid feels vague or evasive.</td><td>Over-explaining feels patronizing or distrustful of the listener.</td></tr><tr><td>Written Follow-Ups</td><td>Emails summarize exact action items, owners, and deadlines.</td><td>Relational warmth comes first; sensitive points are handled in person.</td></tr></table></div>
-<h2 class="module">03  Cultural Value Dimensions: Individualism &amp; Power Distance</h2>
+<table>
+<thead><tr><th>Communication Dimension</th><th>Low-Context Style (e.g., Canada, USA, Germany)</th><th>High-Context Style (e.g., Japan, Arab World, Latin America)</th></tr></thead>
+<tbody>
+<tr><td>Where Meaning Lives</td><td>Explicitly stated in words, written rules, and detailed contracts.</td><td>Embedded in tone, relationship, status, and unspoken shared norms.</td></tr>
+<tr><td>Delivering Feedback</td><td>Direct and task-focused ('This section needs revision').</td><td>Indirect and face-saving ('We might explore another angle here').</td></tr>
+<tr><td>Clarity &amp; Precision</td><td>Precision is valued; leaving things unsaid feels vague or evasive.</td><td>Over-explaining feels patronizing or distrustful of the listener.</td></tr>
+<tr><td>Written Follow-Ups</td><td>Emails summarize exact action items, owners, and deadlines.</td><td>Relational warmth comes first; sensitive points are handled in person.</td></tr>
+</tbody></table>
+</section>
+
+<section class="module">
+<div class="module-heading"><span class="number">03</span><h2>Cultural Value Dimensions: Individualism &amp; Power Distance</h2></div>
 <p class="lead">Lead Contributor: Joel</p>
-<p>Beyond how messages are phrased, deeper cultural values shape how teams make decisions and handle authority. Geert Hofstede&#x27;s cultural dimensions research (Hofstede, Hofstede, &amp; Minkov, 2010) highlights two critical variables that frequently surface in group projects and workplaces:</p>
-<p>Individualism vs. Collectivism: In individualistic cultures, personal accountability, independent initiative, and open debate are prioritized. In collectivistic cultures, group harmony, loyalty, and protecting collective &#x27;face&#x27; (reputation and dignity) take precedence over individual credit or public disagreement.</p>
-<p>Power Distance: Low power-distance environments encourage students and junior employees to question instructors or managers openly. In high power-distance cultures, showing deference to elders, instructors, or supervisors is a sign of respect—meaning a quiet team member may be showing respect rather than lacking ideas.</p>
-<h2 class="module">04  Verbal Differences: Directness, Silence, and Turn-Taking</h2>
+<p>Beyond how messages are phrased, deeper cultural values shape how teams make decisions and handle authority. Geert Hofstede's cultural dimensions research (Hofstede, Hofstede, &amp; Minkov, 2010) highlights two critical variables that frequently surface in group projects and workplaces:</p>
+<ul>
+<li>Individualism vs. Collectivism: In individualistic cultures, personal accountability, independent initiative, and open debate are prioritized. In collectivistic cultures, group harmony, loyalty, and protecting collective 'face' (reputation and dignity) take precedence over individual credit or public disagreement.</li>
+<li>Power Distance: Low power-distance environments encourage students and junior employees to question instructors or managers openly. In high power-distance cultures, showing deference to elders, instructors, or supervisors is a sign of respect—meaning a quiet team member may be showing respect rather than lacking ideas.</li>
+</ul>
+</section>
+
+<section class="module">
+<div class="module-heading"><span class="number">04</span><h2>Verbal Differences: Directness, Silence, and Turn-Taking</h2></div>
 <p class="lead">Lead Contributor: Joel</p>
 <p>Even when everyone speaks English, cultural rules around verbal style dramatically alter how conversations flow (Ting-Toomey &amp; Dorjee, 2019). Key verbal differences include:</p>
-<p>Direct vs. Indirect Refusal: Low-context speakers typically say &#x27;No, I can&#x27;t make that deadline.&#x27; High-context speakers often avoid a flat &#x27;no&#x27; to preserve harmony, using phrases like &#x27;That may be difficult&#x27; or &#x27;I will try my best&#x27; to signal a polite refusal.</p>
-<p>The Meaning of Silence: In North American settings, pauses longer than a few seconds often trigger discomfort and quick interruptions. In many East Asian and Indigenous communication traditions, silence signals thoughtful reflection and respect for what was just said.</p>
-<p>Turn-Taking &amp; Overlap: Some cultures treat conversational overlap as enthusiastic engagement (&#x27;high-involvement&#x27; style), while others view interrupting before a speaker finishes as dismissive.</p>
-<h2 class="module">05  Nonverbal Communication: Space, Eye Contact, and Gestures</h2>
+<ul>
+<li>Direct vs. Indirect Refusal: Low-context speakers typically say 'No, I can't make that deadline.' High-context speakers often avoid a flat 'no' to preserve harmony, using phrases like 'That may be difficult' or 'I will try my best' to signal a polite refusal.</li>
+<li>The Meaning of Silence: In North American settings, pauses longer than a few seconds often trigger discomfort and quick interruptions. In many East Asian and Indigenous communication traditions, silence signals thoughtful reflection and respect for what was just said.</li>
+<li>Turn-Taking &amp; Overlap: Some cultures treat conversational overlap as enthusiastic engagement ('high-involvement' style), while others view interrupting before a speaker finishes as dismissive.</li>
+</ul>
+</section>
+
+<section class="module">
+<div class="module-heading"><span class="number">05</span><h2>Nonverbal Communication: Space, Eye Contact, and Gestures</h2></div>
 <p class="lead">Lead Contributor: Mahad</p>
 <p>Nonverbal signals carry the majority of emotional and relational meaning in face-to-face interactions, yet they are among the easiest cues to misinterpret across cultures (Matsumoto, Frank, &amp; Hwang, 2013):</p>
-<p>Eye Contact (Oculesics): Sustained eye contact signals honesty and confidence in Canadian and Western workplaces, whereas prolonged direct eye contact with a supervisor or elder can be perceived as confrontational or disrespectful in several Asian, African, and Indigenous cultures.</p>
-<p>Personal Space (Proxemics): Hall (1976) noted that comfortable conversational distance varies widely. Contact-oriented cultures stand closer during conversation; stepping back to regain &#x27;personal bubble&#x27; space can unintentionally signal coldness.</p>
-<p>Facial Expressions &amp; Gestures: A smile universally signals friendliness, yet in some cultures it is also used to mask embarrassment or soften uncomfortable news. Common hand gestures (such as pointing with one finger or using the &#x27;OK&#x27; sign) carry offensive meanings in other regions.</p>
-<h2 class="module">06  Time Orientation: Monochronic vs. Polychronic Schedules</h2>
+<ul>
+<li>Eye Contact (Oculesics): Sustained eye contact signals honesty and confidence in Canadian and Western workplaces, whereas prolonged direct eye contact with a supervisor or elder can be perceived as confrontational or disrespectful in several Asian, African, and Indigenous cultures.</li>
+<li>Personal Space (Proxemics): Hall (1976) noted that comfortable conversational distance varies widely. Contact-oriented cultures stand closer during conversation; stepping back to regain 'personal bubble' space can unintentionally signal coldness.</li>
+<li>Facial Expressions &amp; Gestures: A smile universally signals friendliness, yet in some cultures it is also used to mask embarrassment or soften uncomfortable news. Common hand gestures (such as pointing with one finger or using the 'OK' sign) carry offensive meanings in other regions.</li>
+</ul>
+</section>
+
+<section class="module">
+<div class="module-heading"><span class="number">06</span><h2>Time Orientation: Monochronic vs. Polychronic Schedules</h2></div>
 <p class="lead">Lead Contributor: Mahad</p>
-<p>Cultural attitudes toward time directly affect project deadlines, meeting punctuality, and teamwork (Hall, 1976; Meyer, 2014). Monochronic cultures treat time as linear and tangible—&#x27;time is money&#x27;—emphasizing strict agendas, punctual start times, and completing one task before starting another. Polychronic cultures view time as fluid and prioritize human relationships over rigid schedules, meaning a conversation with a colleague may naturally extend past a scheduled start time without disrespect.</p>
-<h2 class="module">07  Real-World Scenarios: Research in Action</h2>
+<p>Cultural attitudes toward time directly affect project deadlines, meeting punctuality, and teamwork (Hall, 1976; Meyer, 2014). Monochronic cultures treat time as linear and tangible—'time is money'—emphasizing strict agendas, punctual start times, and completing one task before starting another. Polychronic cultures view time as fluid and prioritize human relationships over rigid schedules, meaning a conversation with a colleague may naturally extend past a scheduled start time without disrespect.</p>
+</section>
+
+<section class="module">
+<div class="module-heading"><span class="number">07</span><h2>Real-World Scenarios: Research in Action</h2></div>
 <p class="lead">Lead Contributor: Sened</p>
 <p>Applying intercultural communication theory prevents everyday misunderstandings in school and work teams. Consider two practical scenarios:</p>
-<div class="table-wrap"><table><tr><th>Scenario A: The Quiet Teammate in a Group Project (Power Distance &amp; Turn-Taking)<br>Situation: During a fast-paced brainstorming session, three teammates talk rapidly over each other while a fourth teammate remains silent. The group assumes the quiet member is unprepared.
-Cultural Insight: The silent member comes from a high-context, high power-distance background where interrupting is disrespectful and ideas are shared only after careful thought.
-Strategy: Pause after key questions, invite input round-robin style (&#x27;We&#x27;d love your perspective before finalizing&#x27;), and allow written follow-up in the team chat.</th></tr></table></div>
-<div class="table-wrap"><table><tr><th>Scenario B: Ambiguous Feedback on a Draft (Direct vs. Indirect Style)<br>Situation: A team member asks for feedback on a report. A colleague replies, &#x27;You put a lot of effort into this; maybe we could look at another structure too.&#x27; The writer assumes the draft is approved as-is.
-Cultural Insight: The reviewer used indirect, face-saving feedback (Ting-Toomey &amp; Dorjee, 2019) to signal that major structural revisions were needed without embarrassing the writer.
-Strategy: Summarize concrete next steps aloud (&#x27;To make sure we&#x27;re aligned, should I reorganize sections 2 and 3 before Friday?&#x27;) so expectations are crystal clear.</th></tr></table></div>
-<h2 class="module">08  Practical Intercultural Communication Playbook</h2>
+<div class="scenario">
+<h3>Scenario A: The Quiet Teammate in a Group Project (Power Distance &amp; Turn-Taking)</h3>
+<p>Situation: During a fast-paced brainstorming session, three teammates talk rapidly over each other while a fourth teammate remains silent. The group assumes the quiet member is unprepared.</p>
+<p>Cultural Insight: The silent member comes from a high-context, high power-distance background where interrupting is disrespectful and ideas are shared only after careful thought.</p>
+<p>Strategy: Pause after key questions, invite input round-robin style ('We'd love your perspective before finalizing'), and allow written follow-up in the team chat.</p>
+</div>
+<div class="scenario">
+<h3>Scenario B: Ambiguous Feedback on a Draft (Direct vs. Indirect Style)</h3>
+<p>Situation: A team member asks for feedback on a report. A colleague replies, 'You put a lot of effort into this; maybe we could look at another structure too.' The writer assumes the draft is approved as-is.</p>
+<p>Cultural Insight: The reviewer used indirect, face-saving feedback (Ting-Toomey &amp; Dorjee, 2019) to signal that major structural revisions were needed without embarrassing the writer.</p>
+<p>Strategy: Summarize concrete next steps aloud ('To make sure we're aligned, should I reorganize sections 2 and 3 before Friday?') so expectations are crystal clear.</p>
+</div>
+</section>
+
+<section class="module">
+<div class="module-heading"><span class="number">08</span><h2>Practical Intercultural Communication Playbook</h2></div>
 <p class="lead">Lead Contributor: Sened</p>
 <p>To translate this research into daily habits, our team developed a five-step checklist for diverse classrooms and workplaces:</p>
-<p class="numbered">1. Separate Intent from Impact: When a tone, pause, or gesture feels abrupt or unclear, pause and ask whether a cultural norm—not hostility—explains the difference.</p>
-<p class="numbered">2. Pair Spoken Clarity with Written Recaps: Balance warm, respectful conversation with clear written bullet points summarizing decisions, owners, and deadlines.</p>
-<p class="numbered">3. Create Space for Multiple Voices: Use structured turn-taking and asynchronous channels (shared docs/chat) so reflective communicators have equal airtime.</p>
-<p class="numbered">4. Frame Feedback Constructively: Focus critique on the shared task or document rather than the person to protect dignity across both individualistic and collectivistic norms.</p>
-<p class="numbered">5. Confirm Shared Understanding: End important discussions by recapping key takeaways in plain language rather than asking &#x27;Does everyone understand?&#x27;</p>
+<ol>
+<li>Separate Intent from Impact: When a tone, pause, or gesture feels abrupt or unclear, pause and ask whether a cultural norm—not hostility—explains the difference.</li>
+<li>Pair Spoken Clarity with Written Recaps: Balance warm, respectful conversation with clear written bullet points summarizing decisions, owners, and deadlines.</li>
+<li>Create Space for Multiple Voices: Use structured turn-taking and asynchronous channels (shared docs/chat) so reflective communicators have equal airtime.</li>
+<li>Frame Feedback Constructively: Focus critique on the shared task or document rather than the person to protect dignity across both individualistic and collectivistic norms.</li>
+<li>Confirm Shared Understanding: End important discussions by recapping key takeaways in plain language rather than asking 'Does everyone understand?'</li>
+</ol>
+</section>
+
+<section class="references">
 <h2>References</h2>
 <p>Hall, E. T. (1976). Beyond culture. Anchor Books.</p>
 <p>Hofstede, G., Hofstede, G. J., &amp; Minkov, M. (2010). Cultures and organizations: Software of the mind (3rd ed.). McGraw-Hill.</p>
@@ -133,7 +169,9 @@ Strategy: Summarize concrete next steps aloud (&#x27;To make sure we&#x27;re ali
 <p>Meyer, E. (2014). The culture map: Breaking through the invisible boundaries of global business. PublicAffairs.</p>
 <p>Samovar, L. A., Porter, R. E., McDaniel, E. R., &amp; Roy, C. S. (2017). Communication between cultures (9th ed.). Cengage Learning.</p>
 <p>Ting-Toomey, S., &amp; Dorjee, T. (2019). Communicating across cultures (2nd ed.). Guilford Press.</p>
-</main>
+</section>
 </div>
+<footer class="footer">Team: Zain, Joel, Mahad, and Sened • Applied Communication Research Guide</footer>
+</main>
 </body>
 </html>
